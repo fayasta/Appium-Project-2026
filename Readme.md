@@ -198,7 +198,7 @@ does not meet the concurrently installed one 2.x.x
 ```bash
 # Install specific driver versions compatible with Appium 2.x
 appium driver install uiautomator2@2.34.1
-appium driver install xcuitest@5.15.1
+appium driver install xcuitest@9.10.5
 
 # Verify drivers are installed
 appium driver list
@@ -262,7 +262,7 @@ Terminal should show:
 [Appium] Appium REST http interface listener started on http://127.0.0.1:4723
 [Appium] Available drivers:
 [Appium]   - uiautomator2@2.34.1 (automationName 'UiAutomator2')
-[Appium]   - xcuitest@5.15.1 (automationName 'XCUITest')
+[Appium]   - xcuitest@9.10.5 (automationName 'XCUITest')
 ```
 
 **Option 3: Run a Test (Best Verification)**

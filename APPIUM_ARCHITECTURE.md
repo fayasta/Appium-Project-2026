@@ -533,7 +533,7 @@ appium driver list
 
 # Output shows:
 # ✓ uiautomator2@2.34.1 [installed (npm)]
-# ✓ xcuitest@4.35.0 [installed (npm)]
+# ✓ xcuitest@9.10.5 [installed (npm)]
 ```
 
 ---

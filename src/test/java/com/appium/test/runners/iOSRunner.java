@@ -21,7 +21,7 @@ import org.testng.annotations.BeforeClass;
         },
         monochrome = true,
         dryRun = false,
-        tags = "@smoke or @login or @home"
+        tags = "@native"
 )
 public class iOSRunner extends AbstractTestNGCucumberTests {
 
